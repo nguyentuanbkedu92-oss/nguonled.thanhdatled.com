@@ -16,86 +16,13 @@
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Nguồn LED Thành Đạt","url":"https://nguonled.thanhdatled.com/","logo":"https://tdllighting.com/wp-content/uploads/2022/09/tdl-thanhdatled-1.png","contactPoint":{"@type":"ContactPoint","telephone":"0986474671","contactType":"customer service"}}
 </script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="preconnect" href="https://img.thanhdatshop.com"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="/assets/site.css?v=v2-2026-12-15-v3">
 <style>
-
-  :root { --brand-red:#d32f2f; --brand-blue:#0068ff; --text-dark:#222; --border:#e2e8f0; --radius:12px; }
-  * { margin:0; padding:0; box-sizing:border-box; }
-  html, body { overflow-x:hidden; max-width:100%; }
-  img { max-width:100%; }
-  body { font-family:'Segoe UI',Arial,sans-serif; color:var(--text-dark); background:#f4f6f9; line-height:1.6; padding-bottom:70px; }
-  a { text-decoration:none; color:var(--brand-blue); }
-  h1,h2,h3 { line-height:1.35; }
-
-  .site-header { position:sticky; top:0; z-index:1000; background:#fff; border-bottom:1px solid var(--border); padding:12px 24px; display:flex; align-items:center; justify-content:space-between; gap:16px; }
-  .site-header .logo { display:flex; align-items:center; gap:10px; flex-shrink:1; min-width:0; overflow:hidden; }
-  .site-header .logo img { height:44px; width:auto; object-fit:contain; flex-shrink:0; }
-  .site-header .logo .brand-name { font-size:18px; font-weight:800; color:#0f172a; letter-spacing:-0.3px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .site-header nav.desktop-nav { display:flex; gap:6px; font-weight:600; font-size:14.5px; align-items:center; flex-wrap:nowrap; white-space:nowrap; }
-  .site-header nav a { padding:8px 12px; border-radius:6px; color:#222; }
-  .site-header nav a:hover { background:#f4f6f9; }
-  .site-header .contact { display:flex; gap:12px; align-items:center; flex-shrink:0; }
-  .site-header .contact a { padding:8px 16px; border-radius:8px; font-weight:700; font-size:14px; display:flex; align-items:center; gap:6px; color:#fff; white-space:nowrap; }
-  .site-header .contact .hotline { background:var(--brand-red); }
-  .site-header .contact .zalo { background:var(--brand-blue); }
-
-  /* DROPDOWN "DANH MỤC SẢN PHẨM" TRÊN DESKTOP */
-  .nav-dropdown { position:relative; }
-  .nav-dropdown-trigger { cursor:pointer; padding:8px 12px; border-radius:6px; color:#222; font-weight:600; font-size:14.5px; display:inline-flex; align-items:center; gap:4px; }
-  .nav-dropdown-trigger:hover { background:#f4f6f9; }
-  .nav-dropdown-panel { display:none; flex-direction:column; position:absolute; top:100%; left:0; background:#fff; border:1px solid var(--border); border-radius:10px; box-shadow:0 10px 28px rgba(0,0,0,0.14); padding:8px; min-width:230px; max-height:70vh; overflow-y:auto; z-index:1001; }
-  .nav-dropdown-panel a { padding:9px 12px; border-radius:6px; font-size:14px; font-weight:600; color:#222; white-space:normal; }
-  .nav-dropdown-panel a:hover { background:#f4f6f9; }
-  .nav-dropdown:hover .nav-dropdown-panel,
-  .nav-dropdown:focus-within .nav-dropdown-panel { display:flex; }
-
-  /* CHATBOT NỔI GÓC PHẢI */
-  .floating-chatbot-btn { position:fixed; bottom:24px; right:24px; z-index:9998; background:linear-gradient(135deg,#0b1f3a,#1a5fa8); color:#fff; display:flex; align-items:center; gap:10px; padding:10px 18px 10px 10px; border-radius:50px; box-shadow:0 4px 20px rgba(0,0,0,0.25); text-decoration:none; font-weight:600; font-size:14px; border:1px solid rgba(255,204,0,0.4); }
-  .floating-chatbot-icon { width:36px; height:36px; background:#ffcc00; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:18px; color:#0b1f3a; }
-
-  /* THANH DI ĐỘNG DƯỚI CÙNG */
-  .mobile-cta-bar { display:none; position:fixed; bottom:0; left:0; right:0; background:#fff; border-top:1px solid var(--border); z-index:9999; padding:8px 10px; justify-content:space-around; align-items:center; box-shadow:0 -4px 12px rgba(0,0,0,0.1); }
-  .mobile-cta-bar a { flex:1; min-width:0; text-align:center; padding:10px 4px; border-radius:8px; font-weight:700; font-size:13.5px; color:#fff; margin:0 3px; display:flex; align-items:center; justify-content:center; gap:5px; text-decoration:none; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
-  .mobile-cta-bar .m-zalo { background:#0068ff; }
-  .mobile-cta-bar .m-call { background:#d32f2f; }
-  .mobile-cta-bar .m-chat { background:#0b1f3a; color:#ffcc00; border:1px solid rgba(255,204,0,0.4); }
-
-  .menu-toggle { display:none; background:none; border:none; font-size:24px; line-height:1; cursor:pointer; color:#222; padding:4px 8px; }
-  .mobile-nav { display:none; flex-direction:column; background:#fff; border-bottom:1px solid var(--border); position:sticky; top:70px; z-index:999; }
-  .mobile-nav.open { display:flex; }
-  .mobile-nav a { padding:14px 20px; border-bottom:1px solid #f0f0f0; color:#222; font-weight:600; font-size:15px; }
-
-  @media (max-width:768px) {
-    .site-header nav.desktop-nav { display:none; }
-    .site-header .contact { display:none !important; }
-    .floating-chatbot-btn { display:none !important; }
-    .mobile-cta-bar { display:flex !important; }
-    .menu-toggle { display:block; }
-    .container { padding:16px 14px !important; }
-
-    /* FIX: footer không ép cột tối thiểu 250px làm tràn ngang trên điện thoại nhỏ */
-    .site-footer > div { grid-template-columns: 1fr !important; }
-  }
-  @media (min-width:769px) {
-    .mobile-nav { display:none !important; }
-  }
-  @media (min-width:769px) {
-    .mobile-cta-bar { display:none !important; }
-    .floating-chatbot-btn { display:flex !important; }
-  }
-
-  .breadcrumb { max-width:1200px; margin:16px auto 0; padding:0 20px; font-size:13.5px; color:#666; }
-  .breadcrumb a { color:#666; }
-  .container { max-width:1200px; margin:0 auto; padding:24px 20px; }
-
-  /* ICON MẠNG XÃ HỘI Ở FOOTER */
-  .footer-social { display:flex; gap:10px; margin-top:14px; }
-  .footer-social a { width:36px; height:36px; border-radius:50%; background:rgba(255,255,255,0.08); display:flex; align-items:center; justify-content:center; font-size:16px; color:#fff; }
-  .footer-social a:hover { background:rgba(255,255,255,0.18); }
-  
-.hero { background:linear-gradient(135deg,#0b1f3a 0%,#123a6b 100%); color:#fff; padding:64px 20px; text-align:center; }
+.hero { background:radial-gradient(circle at 85% 20%,rgba(255,184,0,.28),transparent 34%),linear-gradient(135deg,#07172e 0%,#123a6b 100%); color:#fff; padding:64px 20px; } .hero-inner{max-width:1200px;margin:auto;display:grid;grid-template-columns:1.05fr .95fr;gap:42px;align-items:center}.hero-panel{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:22px;padding:34px;backdrop-filter:blur(8px)}.hero-panel strong{display:block;font-size:28px;color:#ffcc00;margin-bottom:10px}.hero-panel span{color:#dbeafe;line-height:1.7}
 .hero h1 { font-size:32px; font-weight:800; margin-bottom:14px; letter-spacing:-0.5px; }
-.hero p { font-size:16px; color:#cbd5e1; max-width:640px; margin:0 auto 26px; }
-.hero .hero-actions { display:flex; gap:14px; justify-content:center; flex-wrap:wrap; }
+.hero p { font-size:16px; color:#cbd5e1; max-width:640px; margin:0 0 26px; }
+.hero .hero-actions { display:flex; gap:14px; flex-wrap:wrap; }
 .hero .hero-actions a { padding:13px 26px; border-radius:8px; font-weight:700; font-size:15px; display:inline-flex; align-items:center; gap:8px; }
 .hero .btn-primary { background:#ffcc00; color:#0b1f3a; }
 .hero .btn-secondary { background:rgba(255,255,255,0.12); color:#fff; border:1px solid rgba(255,255,255,0.3); }
@@ -107,7 +34,7 @@
 .intro-seo { background:#fff; border-radius:14px; padding:32px; border:1px solid #e2e8f0; line-height:1.8; color:#444; font-size:15px; }
 .intro-seo h2 { font-size:20px; color:#111; margin-bottom:14px; }
 @media (max-width:768px) {
-  .hero { padding:40px 16px; }
+  .hero { padding:40px 16px; } .hero-inner{grid-template-columns:1fr;gap:26px}
   .hero h1 { font-size:24px; }
   .hero p { font-size:14.5px; }
   .section-block { padding:32px 16px; }
@@ -125,7 +52,7 @@
     <nav class="desktop-nav">
       <div class="nav-dropdown" tabindex="0">
         <span class="nav-dropdown-trigger">Danh mục sản phẩm ▾</span>
-        <div class="nav-dropdown-panel"><a href="/danh-muc/nguon-meanwell/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn Mean Well</a><a href="/danh-muc/nguon-philips/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn Philips</a><a href="/danh-muc/nguon-done/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn DONE</a><a href="/danh-muc/nguon-inventronics/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn Inventronics</a><a href="/danh-muc/nguon-osram/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn OSRAM</a><a href="/danh-muc/nguon-lifud/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn Lifud</a><a href="/danh-muc/nguon-eaglerise/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn Eaglerise</a><a href="/danh-muc/nguon-moso/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn MOSO</a><a href="/danh-muc/nguon-to-ong/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn tổ ong</a><a href="/danh-muc/nguon-led-den-pha/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn LED cho đèn pha</a><a href="/danh-muc/nguon-led-den-duong/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn LED cho đèn đường</a><a href="/danh-muc/nguon-led-den-nha-xuong/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn LED cho đèn nhà xưởng</a><a href="/danh-muc/nguon-suncom/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn Suncom</a></div>
+        <div class="nav-dropdown-panel"><a href="/danh-muc/nguon-meanwell/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn Mean Well</a><a href="/danh-muc/nguon-to-ong/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn tổ ong</a></div>
       </div>
       <a href="/gioi-thieu/">Giới thiệu</a>
       <a href="/bai-viet/">Bài viết</a>
@@ -141,248 +68,196 @@
       <span>Danh mục sản phẩm</span> <span>▾</span>
     </a>
     <div id="mobileCategorySub" style="display:none; flex-direction:column;">
-      <a href="/danh-muc/nguon-meanwell/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn Mean Well</a><a href="/danh-muc/nguon-philips/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn Philips</a><a href="/danh-muc/nguon-done/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn DONE</a><a href="/danh-muc/nguon-inventronics/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn Inventronics</a><a href="/danh-muc/nguon-osram/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn OSRAM</a><a href="/danh-muc/nguon-lifud/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn Lifud</a><a href="/danh-muc/nguon-eaglerise/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn Eaglerise</a><a href="/danh-muc/nguon-moso/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn MOSO</a><a href="/danh-muc/nguon-to-ong/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn tổ ong</a><a href="/danh-muc/nguon-led-den-pha/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn LED cho đèn pha</a><a href="/danh-muc/nguon-led-den-duong/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn LED cho đèn đường</a><a href="/danh-muc/nguon-led-den-nha-xuong/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn LED cho đèn nhà xưởng</a><a href="/danh-muc/nguon-suncom/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn Suncom</a>
+      <a href="/danh-muc/nguon-meanwell/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn Mean Well</a><a href="/danh-muc/nguon-to-ong/" style="padding-left:24px; font-size:14px; background:#f8fafc; border-bottom:1px solid #f0f0f0;">- Nguồn tổ ong</a>
     </div>
     <a href="/gioi-thieu/">Giới thiệu</a>
     <a href="/bai-viet/">Bài viết</a>
   </nav>
 
-<section class="hero">
+<section class="hero"><div class="hero-inner"><div>
   <h1>Nguồn LED Driver Nhiều Hãng - Giá Sỉ Toàn Quốc</h1>
   <p>Nguồn LED driver nhiều hãng cho đèn pha, đèn đường, đèn nhà xưởng. Giá sỉ, bảo hành rõ ràng, giao hàng toàn quốc, tư vấn chọn nguồn miễn phí.</p>
   <div class="hero-actions">
-    <a class="btn-primary" href="tel:0986474671">📞 Gọi tư vấn: 0986474671</a>
-    <a class="btn-secondary" href="https://zalo.me/0986474671" target="_blank" rel="noopener">💬 Chat Zalo</a>
-  </div>
-</section>
+    <a class="btn-primary" href="tel:0986474671">Gọi tư vấn: 0986474671</a>
+    <a class="btn-secondary" href="https://zalo.me/0986474671" target="_blank" rel="noopener">Nhận báo giá Zalo</a>
+  </div></div>
+  <div class="hero-panel"><strong>389+ sản phẩm đang hiển thị</strong><span>Giá sỉ · Tư vấn chọn công suất · Giao hàng toàn quốc</span></div>
+</div></section>
 
 <div class="section-block" style="padding-top:36px; padding-bottom:0;">
-  
-    <div style="display:grid; grid-template-columns:repeat(4,1fr); gap:16px;">
-      <div style="text-align:center; padding:20px 10px;"><div style="font-size:30px;">🏆</div><div style="font-weight:700; margin-top:8px; font-size:14.5px;">Chính hãng 100%</div></div>
-      <div style="text-align:center; padding:20px 10px;"><div style="font-size:30px;">🛡️</div><div style="font-weight:700; margin-top:8px; font-size:14.5px;">Bảo hành dài hạn</div></div>
-      <div style="text-align:center; padding:20px 10px;"><div style="font-size:30px;">🚚</div><div style="font-weight:700; margin-top:8px; font-size:14.5px;">Giao hàng toàn quốc</div></div>
-      <div style="text-align:center; padding:20px 10px;"><div style="font-size:30px;">📞</div><div style="font-weight:700; margin-top:8px; font-size:14.5px;">Tư vấn 24/7</div></div>
+  <div class="trust-grid">
+      <div class="trust-item"><strong>Giá sỉ tận xưởng</strong><span>Báo giá nhanh theo số lượng</span></div>
+      <div class="trust-item"><strong>Tư vấn đúng nhu cầu</strong><span>Chọn công suất theo không gian</span></div>
+      <div class="trust-item"><strong>Bảo hành rõ ràng</strong><span>Hỗ trợ kỹ thuật sau bán hàng</span></div>
+      <div class="trust-item"><strong>Giao hàng toàn quốc</strong><span>Đóng gói cẩn thận, gửi nhanh</span></div>
     </div>
 </div>
 
 <section class="section-block">
   <h2 class="section-title">Danh mục sản phẩm</h2>
   <p class="section-sub">Chọn nguồn LED theo hãng hoặc theo ứng dụng: đèn pha, đèn đường, đèn nhà xưởng</p>
-  <div class="category-grid">
-    <a href="/danh-muc/nguon-meanwell/" style="background:#fff; border:1px solid #e2e8f0; border-radius:14px; padding:24px 16px; text-align:center; display:block; transition:0.2s;">
-      <div style="font-size:32px; margin-bottom:10px;">💡</div>
-      <div style="font-weight:700; font-size:15px; color:#222;">Nguồn Mean Well</div>
-    </a>
-    <a href="/danh-muc/nguon-philips/" style="background:#fff; border:1px solid #e2e8f0; border-radius:14px; padding:24px 16px; text-align:center; display:block; transition:0.2s;">
-      <div style="font-size:32px; margin-bottom:10px;">🏮</div>
-      <div style="font-weight:700; font-size:15px; color:#222;">Nguồn Philips</div>
-    </a>
-    <a href="/danh-muc/nguon-done/" style="background:#fff; border:1px solid #e2e8f0; border-radius:14px; padding:24px 16px; text-align:center; display:block; transition:0.2s;">
-      <div style="font-size:32px; margin-bottom:10px;">🔦</div>
-      <div style="font-weight:700; font-size:15px; color:#222;">Nguồn DONE</div>
-    </a>
-    <a href="/danh-muc/nguon-inventronics/" style="background:#fff; border:1px solid #e2e8f0; border-radius:14px; padding:24px 16px; text-align:center; display:block; transition:0.2s;">
-      <div style="font-size:32px; margin-bottom:10px;">🏭</div>
-      <div style="font-weight:700; font-size:15px; color:#222;">Nguồn Inventronics</div>
-    </a>
-    <a href="/danh-muc/nguon-osram/" style="background:#fff; border:1px solid #e2e8f0; border-radius:14px; padding:24px 16px; text-align:center; display:block; transition:0.2s;">
-      <div style="font-size:32px; margin-bottom:10px;">🏠</div>
-      <div style="font-weight:700; font-size:15px; color:#222;">Nguồn OSRAM</div>
-    </a>
-    <a href="/danh-muc/nguon-lifud/" style="background:#fff; border:1px solid #e2e8f0; border-radius:14px; padding:24px 16px; text-align:center; display:block; transition:0.2s;">
-      <div style="font-size:32px; margin-bottom:10px;">✨</div>
-      <div style="font-weight:700; font-size:15px; color:#222;">Nguồn Lifud</div>
-    </a>
-    <a href="/danh-muc/nguon-eaglerise/" style="background:#fff; border:1px solid #e2e8f0; border-radius:14px; padding:24px 16px; text-align:center; display:block; transition:0.2s;">
-      <div style="font-size:32px; margin-bottom:10px;">💡</div>
-      <div style="font-weight:700; font-size:15px; color:#222;">Nguồn Eaglerise</div>
-    </a>
-    <a href="/danh-muc/nguon-moso/" style="background:#fff; border:1px solid #e2e8f0; border-radius:14px; padding:24px 16px; text-align:center; display:block; transition:0.2s;">
-      <div style="font-size:32px; margin-bottom:10px;">🏮</div>
-      <div style="font-weight:700; font-size:15px; color:#222;">Nguồn MOSO</div>
-    </a>
-    <a href="/danh-muc/nguon-to-ong/" style="background:#fff; border:1px solid #e2e8f0; border-radius:14px; padding:24px 16px; text-align:center; display:block; transition:0.2s;">
-      <div style="font-size:32px; margin-bottom:10px;">🔦</div>
-      <div style="font-weight:700; font-size:15px; color:#222;">Nguồn tổ ong</div>
-    </a>
-    <a href="/danh-muc/nguon-led-den-pha/" style="background:#fff; border:1px solid #e2e8f0; border-radius:14px; padding:24px 16px; text-align:center; display:block; transition:0.2s;">
-      <div style="font-size:32px; margin-bottom:10px;">🏭</div>
-      <div style="font-weight:700; font-size:15px; color:#222;">Nguồn LED cho đèn pha</div>
-    </a>
-    <a href="/danh-muc/nguon-led-den-duong/" style="background:#fff; border:1px solid #e2e8f0; border-radius:14px; padding:24px 16px; text-align:center; display:block; transition:0.2s;">
-      <div style="font-size:32px; margin-bottom:10px;">🏠</div>
-      <div style="font-weight:700; font-size:15px; color:#222;">Nguồn LED cho đèn đường</div>
-    </a>
-    <a href="/danh-muc/nguon-led-den-nha-xuong/" style="background:#fff; border:1px solid #e2e8f0; border-radius:14px; padding:24px 16px; text-align:center; display:block; transition:0.2s;">
-      <div style="font-size:32px; margin-bottom:10px;">✨</div>
-      <div style="font-weight:700; font-size:15px; color:#222;">Nguồn LED cho đèn nhà xưởng</div>
-    </a>
-    <a href="/danh-muc/nguon-suncom/" style="background:#fff; border:1px solid #e2e8f0; border-radius:14px; padding:24px 16px; text-align:center; display:block; transition:0.2s;">
-      <div style="font-size:32px; margin-bottom:10px;">💡</div>
-      <div style="font-weight:700; font-size:15px; color:#222;">Nguồn Suncom</div>
-    </a></div>
+  <div class="category-grid"><a class="category-card" href="/danh-muc/nguon-meanwell/"><div class="category-icon" aria-hidden="true">💡</div><div><strong>Nguồn Mean Well</strong><span>389 sản phẩm · Xem danh mục →</span></div></a><a class="category-card" href="/danh-muc/nguon-to-ong/"><div class="category-icon" aria-hidden="true">🏮</div><div><strong>Nguồn tổ ong</strong><span>47 sản phẩm · Xem danh mục →</span></div></a></div>
 </section>
 
 <section class="section-block alt">
   <h2 class="section-title">Sản phẩm nổi bật</h2>
   <p class="section-sub">Những sản phẩm bán chạy nhất được khách hàng tin dùng</p>
-  <div style="display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:20px;">
+  <div class="card-grid">
   <a class="product-card" href="/san-pham/nguon-meanwell-lrs-100n2-12-102w12v85a-npp-thanh-dat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://store.potech.vn/wp-content/uploads/2025/08/2.webp" alt="Nguồn Meanwell LRS-100N2-12 (102W/12V/8.5A) – NPP Thành Đạt" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-100N2-12 (102W/12V/8.5A) – NPP Thành Đạt</h3>
+    <img src="https://store.potech.vn/wp-content/uploads/2025/08/2.webp" alt="Nguồn Meanwell LRS-100N2-12 (102W/12V/8.5A) – NPP Thành Đạt - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>102W</span><span>TDL-MW-LRS-100N2-12</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-100N2-12 (102W/12V/8.5A) – NPP Thành Đạt</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">150.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/nguon-meanwell-lrs-150-12-150w-12v-125a-npp-thanh-dat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://store.potech.vn/wp-content/uploads/2025/10/1-1.webp" alt="Nguồn Meanwell LRS-150-12 (150W 12V 12.5A) – NPP Thành Đạt" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-150-12 (150W 12V 12.5A) – NPP Thành Đạt</h3>
+    <img src="https://store.potech.vn/wp-content/uploads/2025/10/1-1.webp" alt="Nguồn Meanwell LRS-150-12 (150W 12V 12.5A) – NPP Thành Đạt - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span><span>TDL-MW-LRS-150-12</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-150-12 (150W 12V 12.5A) – NPP Thành Đạt</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">510.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/nguon-meanwell-lrs-150-15-150w-15v-10a-npp-thanh-dat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://store.potech.vn/wp-content/uploads/2025/10/1-3.webp" alt="Nguồn Meanwell LRS-150-15 (150W 15V 10A) – NPP Thành Đạt" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-150-15 (150W 15V 10A) – NPP Thành Đạt</h3>
+    <img src="https://store.potech.vn/wp-content/uploads/2025/10/1-3.webp" alt="Nguồn Meanwell LRS-150-15 (150W 15V 10A) – NPP Thành Đạt - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>150W</span><span>TDL-MW-LRS-150-15</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-150-15 (150W 15V 10A) – NPP Thành Đạt</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">510.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/nguon-meanwell-lrs-150-36-1548w-36v-43a-npp-thanh-dat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://store.potech.vn/wp-content/uploads/2025/10/1-4.webp" alt="Nguồn Meanwell LRS-150-36 (154.8W 36V 4.3A) – NPP Thành Đạt" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-150-36 (154.8W 36V 4.3A) – NPP Thành Đạt</h3>
+    <img src="https://store.potech.vn/wp-content/uploads/2025/10/1-4.webp" alt="Nguồn Meanwell LRS-150-36 (154.8W 36V 4.3A) – NPP Thành Đạt - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>154.8W</span><span>TDL-MW-LRS-150-36</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-150-36 (154.8W 36V 4.3A) – NPP Thành Đạt</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">510.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/nguon-meanwell-lrs-150-48-1584w-48v-33a-npp-thanh-dat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://store.potech.vn/wp-content/uploads/2025/10/1-5.webp" alt="Nguồn Meanwell LRS-150-48 (158.4W 48V 3.3A) – NPP Thành Đạt" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-150-48 (158.4W 48V 3.3A) – NPP Thành Đạt</h3>
+    <img src="https://store.potech.vn/wp-content/uploads/2025/10/1-5.webp" alt="Nguồn Meanwell LRS-150-48 (158.4W 48V 3.3A) – NPP Thành Đạt - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>158.4W</span><span>TDL-MW-LRS-150-48</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-150-48 (158.4W 48V 3.3A) – NPP Thành Đạt</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">510.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/nguon-meanwell-lrs-150f-5-110w-5v-22a-npp-thanh-dat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://store.potech.vn/wp-content/uploads/2025/10/1-2.webp" alt="Nguồn Meanwell LRS-150F-5 (110W 5V 22A) – NPP Thành Đạt" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-150F-5 (110W 5V 22A) – NPP Thành Đạt</h3>
+    <img src="https://store.potech.vn/wp-content/uploads/2025/10/1-2.webp" alt="Nguồn Meanwell LRS-150F-5 (110W 5V 22A) – NPP Thành Đạt - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>110W</span><span>TDL-MW-LRS-150F-5</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-150F-5 (110W 5V 22A) – NPP Thành Đạt</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">600.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/nguon-meanwell-lrs-200-12-204w-12v-17a-npp-thanh-dat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://store.potech.vn/wp-content/uploads/2025/11/1-3.webp" alt="Nguồn Meanwell LRS-200-12 (204W 12V 17A) – NPP Thành Đạt" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-200-12 (204W 12V 17A) – NPP Thành Đạt</h3>
+    <img src="https://store.potech.vn/wp-content/uploads/2025/11/1-3.webp" alt="Nguồn Meanwell LRS-200-12 (204W 12V 17A) – NPP Thành Đạt - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>204W</span><span>TDL-MW-LRS-200-12</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-200-12 (204W 12V 17A) – NPP Thành Đạt</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">630.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/nguon-meanwell-lrs-200-15-210w-15v-14a-npp-thanh-dat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://store.potech.vn/wp-content/uploads/2025/12/1-3.webp" alt="Nguồn Meanwell LRS-200-15 (210W 15V 14A) – NPP Thành Đạt" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-200-15 (210W 15V 14A) – NPP Thành Đạt</h3>
+    <img src="https://store.potech.vn/wp-content/uploads/2025/12/1-3.webp" alt="Nguồn Meanwell LRS-200-15 (210W 15V 14A) – NPP Thành Đạt - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>210W</span><span>TDL-MW-LRS-200-15</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-200-15 (210W 15V 14A) – NPP Thành Đạt</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">810.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/nguon-meanwell-lrs-200-24-2112w-24v-88a-npp-thanh-dat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://store.potech.vn/wp-content/uploads/2025/12/1.webp" alt="Nguồn Meanwell LRS-200-24 (211.2W 24V 8.8A) – NPP Thành Đạt" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-200-24 (211.2W 24V 8.8A) – NPP Thành Đạt</h3>
+    <img src="https://store.potech.vn/wp-content/uploads/2025/12/1.webp" alt="Nguồn Meanwell LRS-200-24 (211.2W 24V 8.8A) – NPP Thành Đạt - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>211.2W</span><span>TDL-MW-LRS-200-24</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-200-24 (211.2W 24V 8.8A) – NPP Thành Đạt</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">610.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/nguon-meanwell-lrs-200-36-2124w-36v-59a-npp-thanh-dat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://store.potech.vn/wp-content/uploads/2025/12/1-1.webp" alt="Nguồn Meanwell LRS-200-36 (212.4W 36V 5.9A) – NPP Thành Đạt" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-200-36 (212.4W 36V 5.9A) – NPP Thành Đạt</h3>
+    <img src="https://store.potech.vn/wp-content/uploads/2025/12/1-1.webp" alt="Nguồn Meanwell LRS-200-36 (212.4W 36V 5.9A) – NPP Thành Đạt - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>212.4W</span><span>TDL-MW-LRS-200-36</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-200-36 (212.4W 36V 5.9A) – NPP Thành Đạt</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">700.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/nguon-meanwell-lrs-200-48-2124w-48v-44a-npp-thanh-dat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://store.potech.vn/wp-content/uploads/2025/12/1-2.webp" alt="Nguồn Meanwell LRS-200-48 (212.4W 48V 4.4A) – NPP Thành Đạt" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-200-48 (212.4W 48V 4.4A) – NPP Thành Đạt</h3>
+    <img src="https://store.potech.vn/wp-content/uploads/2025/12/1-2.webp" alt="Nguồn Meanwell LRS-200-48 (212.4W 48V 4.4A) – NPP Thành Đạt - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>212.4W</span><span>TDL-MW-LRS-200-48</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-200-48 (212.4W 48V 4.4A) – NPP Thành Đạt</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">630.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/nguon-meanwell-lrs-200-5-200w-5v-40a-npp-thanh-dat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://store.potech.vn/wp-content/uploads/2025/11/1-2.webp" alt="Nguồn Meanwell LRS-200-5 (200W 5V 40A) – NPP Thành Đạt" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-200-5 (200W 5V 40A) – NPP Thành Đạt</h3>
+    <img src="https://store.potech.vn/wp-content/uploads/2025/11/1-2.webp" alt="Nguồn Meanwell LRS-200-5 (200W 5V 40A) – NPP Thành Đạt - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>200W</span><span>TDL-MW-LRS-200-5</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-200-5 (200W 5V 40A) – NPP Thành Đạt</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">760.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/nguon-meanwell-lrs-450-12-450w-12v-375a-npp-thanh-dat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://store.potech.vn/wp-content/uploads/2026/01/1-1.webp" alt="Nguồn Meanwell LRS-450-12 (450W 12V 37.5A) – NPP Thành Đạt" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-450-12 (450W 12V 37.5A) – NPP Thành Đạt</h3>
+    <img src="https://store.potech.vn/wp-content/uploads/2026/01/1-1.webp" alt="Nguồn Meanwell LRS-450-12 (450W 12V 37.5A) – NPP Thành Đạt - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>450W</span><span>TDL-MW-LRS-450-12</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-450-12 (450W 12V 37.5A) – NPP Thành Đạt</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.390.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/nguon-meanwell-lrs-450-5-375w-5v-75a-npp-thanh-dat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://store.potech.vn/wp-content/uploads/2026/01/1.webp" alt="Nguồn Meanwell LRS-450-5 (375W 5V 75A) – NPP Thành Đạt" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-450-5 (375W 5V 75A) – NPP Thành Đạt</h3>
+    <img src="https://store.potech.vn/wp-content/uploads/2026/01/1.webp" alt="Nguồn Meanwell LRS-450-5 (375W 5V 75A) – NPP Thành Đạt - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>375W</span><span>TDL-MW-LRS-450-5</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-450-5 (375W 5V 75A) – NPP Thành Đạt</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">1.530.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/nguon-meanwell-lrs-50-48-528w-48v-11a-npp-thanh-dat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://store.potech.vn/wp-content/uploads/2025/11/1.webp" alt="Nguồn Meanwell LRS-50-48 (52.8W 48V 1.1A) – NPP Thành Đạt" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-50-48 (52.8W 48V 1.1A) – NPP Thành Đạt</h3>
+    <img src="https://store.potech.vn/wp-content/uploads/2025/11/1.webp" alt="Nguồn Meanwell LRS-50-48 (52.8W 48V 1.1A) – NPP Thành Đạt - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>52.8W</span><span>TDL-MW-LRS-50-48</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-50-48 (52.8W 48V 1.1A) – NPP Thành Đạt</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">340.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/nguon-meanwell-lrs-75-12-72w-12v-6a-npp-thanh-dat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://store.potech.vn/wp-content/uploads/2025/08/1-1.webp" alt="Nguồn Meanwell LRS-75-12 (72W 12V 6A) – NPP Thành Đạt" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-75-12 (72W 12V 6A) – NPP Thành Đạt</h3>
+    <img src="https://store.potech.vn/wp-content/uploads/2025/08/1-1.webp" alt="Nguồn Meanwell LRS-75-12 (72W 12V 6A) – NPP Thành Đạt - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>72W</span><span>TDL-MW-LRS-75-12</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn Meanwell LRS-75-12 (72W 12V 6A) – NPP Thành Đạt</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">360.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/nguon-to-ong-meanwell-lrs-200-33-132w-3v-40a-npp-thanh-dat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://store.potech.vn/wp-content/uploads/2025/11/1-1.webp" alt="Nguồn tổ ong Meanwell LRS-200-3.3 (132W 3V 40A) –  NPP Thành Đạt" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn tổ ong Meanwell LRS-200-3.3 (132W 3V 40A) –  NPP Thành Đạt</h3>
+    <img src="https://store.potech.vn/wp-content/uploads/2025/11/1-1.webp" alt="Nguồn tổ ong Meanwell LRS-200-3.3 (132W 3V 40A) – NPP Thành Đạt - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>132W</span><span>TDL-MW-LRS-200-33</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn tổ ong Meanwell LRS-200-3.3 (132W 3V 40A) –  NPP Thành Đạt</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">760.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/nguon-to-ong-meanwell-lrs-50-12-504w-12v-42a-npp-thanh-dat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://store.potech.vn/wp-content/uploads/2025/09/5-1.webp" alt="Nguồn tổ ong Meanwell LRS-50-12 (50.4W 12V 4.2A) –  NPP Thành Đạt" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn tổ ong Meanwell LRS-50-12 (50.4W 12V 4.2A) –  NPP Thành Đạt</h3>
+    <img src="https://store.potech.vn/wp-content/uploads/2025/09/5-1.webp" alt="Nguồn tổ ong Meanwell LRS-50-12 (50.4W 12V 4.2A) – NPP Thành Đạt - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>50.4W</span><span>TDL-MW-LRS-50-12</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn tổ ong Meanwell LRS-50-12 (50.4W 12V 4.2A) –  NPP Thành Đạt</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">320.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/nguon-to-ong-meanwell-lrs-75-24-768w-24v-32a-npp-thanh-dat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://store.potech.vn/wp-content/uploads/2025/08/1-2.webp" alt="Nguồn tổ ong Meanwell LRS-75-24 (76.8W 24V 3.2A) – NPP Thành Đạt" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn tổ ong Meanwell LRS-75-24 (76.8W 24V 3.2A) – NPP Thành Đạt</h3>
+    <img src="https://store.potech.vn/wp-content/uploads/2025/08/1-2.webp" alt="Nguồn tổ ong Meanwell LRS-75-24 (76.8W 24V 3.2A) – NPP Thành Đạt - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>76.8W</span><span>TDL-MW-LRS-75-24</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn tổ ong Meanwell LRS-75-24 (76.8W 24V 3.2A) – NPP Thành Đạt</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">360.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
     </div>
   </a>
   <a class="product-card" href="/san-pham/nguon-to-ong-meanwell-lrs-75-36-756w-36v-21a-npp-thanh-dat/" style="background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:14px; display:flex; flex-direction:column;">
-    <img src="https://store.potech.vn/wp-content/uploads/2025/08/1-3.webp" alt="Nguồn tổ ong Meanwell LRS-75-36 (75.6W 36V 2.1A) – NPP Thành Đạt" width="250" height="200" loading="lazy" style="width:100%; height:200px; object-fit:contain; margin-bottom:12px;">
-    <h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn tổ ong Meanwell LRS-75-36 (75.6W 36V 2.1A) – NPP Thành Đạt</h3>
+    <img src="https://store.potech.vn/wp-content/uploads/2025/08/1-3.webp" alt="Nguồn tổ ong Meanwell LRS-75-36 (75.6W 36V 2.1A) – NPP Thành Đạt - góc nhìn tổng thể" width="600" height="450" loading="lazy" decoding="async" style="width:100%; object-fit:contain; margin-bottom:12px;">
+    <div class="card-badges"><span>75.6W</span><span>TDL-MW-LRS-75-36</span></div><h3 style="font-size:15px; color:#222; margin-bottom:10px; min-height:40px;">Nguồn tổ ong Meanwell LRS-75-36 (75.6W 36V 2.1A) – NPP Thành Đạt</h3>
     <div style="margin-top:auto; display:flex; justify-content:space-between; align-items:center;">
       <span style="color:#d32f2f; font-weight:800; font-size:16px;">400.000 đ</span>
       <span style="color:#0068ff; font-weight:700; font-size:13px;">Chi tiết &rarr;</span>
@@ -396,6 +271,7 @@
     <p>Nguồn LED Thành Đạt cung cấp nguồn LED driver của nhiều hãng cho đèn pha, đèn đường, đèn nhà xưởng và các công trình chiếu sáng công nghiệp. Mỗi sản phẩm đều có thông số rõ ràng để bạn đối chiếu với công suất và dòng điện của bộ đèn.</p><br><p>Đội ngũ tư vấn hỗ trợ chọn đúng nguồn cho từng chip LED và công suất. Liên hệ hotline 0986474671 hoặc nhắn Zalo để được báo giá sỉ và tư vấn miễn phí.</p>
   </div>
 </section>
+
 
 
   <footer class="site-footer" style="background:#0f172a; color:#cbd5e1; padding:40px 20px 30px; font-size:14px; margin-top:40px;">
@@ -418,6 +294,7 @@
         <p style="margin-bottom:6px;">Tư vấn kỹ thuật 24/7</p>
       </div>
     </div>
+    <script src="/assets/site.js?v=v2-2026-12-15-v3" defer></script>
     <div style="border-top:1px solid rgba(255,255,255,0.1); padding-top:20px; text-align:center;">
       <p>© 2026 Nguồn LED Thành Đạt. All rights reserved.</p>
     </div>
