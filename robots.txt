@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
-
+Disallow: /backup/
+Disallow: /admin/
+Disallow: /wp-admin/
+Disallow: /wp-login.php
 Sitemap: https://nguonled.thanhdatled.com/sitemap.xml
